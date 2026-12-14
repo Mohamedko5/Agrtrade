@@ -1,17 +1,15 @@
-# proposal_ui_app
+# Agrtrade
 
-A new Flutter project.
+This is a UI demo for an agricultural trading system, made with Flutter. It has an admin side and a customer side.
 
-## Getting Started
+- Admin: dashboard, customers, inventory, invoices and finance
+- Customer: products, cart, checkout, orders and invoices
 
-This project is a starting point for a Flutter application.
+All the data is mock data and the login is not real. I used Riverpod for state, go_router for the pages and fl_chart for the charts.
 
-A few resources to get you started if this is your first Flutter project:
+## How to run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
